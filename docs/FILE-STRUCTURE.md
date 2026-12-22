@@ -37,4 +37,3 @@
 | `build_site.py` | Builds `docs/` from `birdseye.html` (icons, manifest, service worker) |
 | `build_sounds.py` | Embeds the crowd and score recordings from `sound/recordings/` into the page |
 | `docs/SYSTEM-DESIGN.md` | How it fits together: architecture, flows, where data lives, decisions, limits |
-| `soccer_viz.md` | The spec this was built from, with a changelog |
