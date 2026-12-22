@@ -7,3 +7,8 @@ sound/recordings/*
 .claude/
 # Downloads from the StatsBomb open data, re-fetched on demand
 tools/.statsbomb-cache/
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/soccer_viz.md
